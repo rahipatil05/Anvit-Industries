@@ -1,0 +1,337 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  html, body {
+    height: 100%;
+    width: 100%;
+    font-family: sans-serif;
+    scroll-behavior: smooth;
+  }
+  
+  #header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 10vh;
+    width: 100%;
+    background-color: black;
+    z-index: 1000;
+  }
+
+  #logo{
+    margin-right: 50px;
+    height: 80%;
+    width: 5%;
+    border-radius: 100%;
+    transition: 1s;
+  }
+  #logo:hover{
+    background-color: rgb(142, 142, 142);
+  }
+  
+  #headitems {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    margin-left: 50px;
+  }
+
+  .headitems {
+    margin: 30px 70px;
+    padding: 10px 20px;
+    border-radius: 100%;
+    transition: all 0.3s ease; /* Smoother and faster */
+  }
+  
+  .headitems:hover {
+
+    color: rgb(129, 129, 129);
+    
+  }
+  
+  
+  .nav-item {
+    margin: 0 20px;
+    cursor: pointer;
+  }
+  
+  #main {
+    width: 100%;
+    min-height: 90vh;
+  }
+
+  #header2 {
+    height: 10%;
+    width: 100%;
+    background-color: darkslategray;
+
+  }
+  
+  .page {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #page1 {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  
+  .bg-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-image: url("https://www.shutterstock.com/image-photo/electricity-electrical-maintenance-service-engineer-260nw-2159213089.jpg");
+    background-size: 100% 125%; /* Zoom in so bottom 20% gets cropped out */
+    background-position: top center; /* Anchor to the top */
+    opacity: 0.4;
+    z-index: 0;
+  }
+  
+  
+  .main-text {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(0, 0, 0);
+    font-size: 130px;
+    font-weight: bold;
+    z-index: 1;
+  }
+
+
+  #page2 { 
+    background-color: #000;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+
+
+  #aboutus{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    font-size: 48px;
+    margin-bottom: 12px;
+  }
+
+
+  #p2image{
+    position: relative;
+    margin-left: 0;
+    margin-right: 0;
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    top: 0;
+  }
+
+
+
+  #page3 {
+    background-color: rgb(0, 0, 0); 
+    justify-content: space-around;
+    position: relative;
+  }
+
+
+
+
+  #page4 { 
+  background-color: rgb(0, 0, 0); 
+  justify-content: space-evenly;
+  }
+
+
+
+  #page5 { background-color: rgb(0, 0, 0); }
+  .text {
+    font-size: 2.5rem;
+  }
+  body{
+    font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    color: #fff;
+  }
+  .hero-content{
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+    justify-content: center;
+  }
+  .sub-text{
+    color: #111;
+    font-size: 20px;
+    max-width: 800px;
+    opacity: 0.9;
+  }
+  .cta-button{
+    background-color: #d4af37;
+    color: #000;
+    padding: 12px 24px;
+    border-radius: 999px;
+    text-decoration: none;
+    font-weight: 600;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  }
+  .cta-button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+    background-color: #c5a134;
+  }
+  .cta-button.small{
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+  #about{
+    padding: 60px;
+    max-width: 600px;
+  }
+  #abtpara{
+    font-size: 18px;
+    opacity: 0.9;
+    margin-bottom: 12px;
+  }
+  .about-list{
+    list-style: disc;
+    padding-left: 18px;
+    line-height: 1.6;
+    opacity: 0.85;
+  }
+  .gallery-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+  }
+  .gallery-grid img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .gallery-grid img:hover{
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.45);
+  }
+  .service-card{
+    background-color: #0f1a1a;
+    width: 260px;
+    min-height: 380px;
+    padding: 16px;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .service-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 16px 32px rgba(0,0,0,0.4);
+  }
+  .service-card img{
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+  .service-card h3{
+    font-size: 20px;
+    font-weight: 600;
+  }
+  .service-card p{
+    font-size: 14px;
+    opacity: 0.85;
+  }
+  .project{
+    width: 420px;
+    height: 320px;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .project img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .project-title{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 12px 16px;
+    background: linear-gradient(transparent, rgba(0,0,0,0.7));
+    font-weight: 600;
+  }
+  .project:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 18px 36px rgba(0,0,0,0.45);
+  }
+  .contact{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 0 60px;
+    width: 100%;
+  }
+  .contact-info{
+    max-width: 480px;
+  }
+  .contact-image{
+    width: 600px;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+  }
+  .contact-info .cta-button{ margin-top: 12px; }
+  .modal{ position: fixed; inset: 0; background: rgba(0,0,0,0.6); display: none; align-items: center; justify-content: center; z-index: 2000; }
+  .modal.open{ display: flex; }
+  .modal-dialog{ position: relative; background: #0f1a1a; border-radius: 16px; width: 600px; max-width: 90%; padding: 24px; box-shadow: 0 16px 40px rgba(0,0,0,0.5); }
+  .modal-close{ position: absolute; top: 12px; right: 16px; background: transparent; color: #fff; border: 0; font-size: 24px; cursor: pointer; }
+  .form-row{ display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
+  input, select, textarea{ width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #334; background: #091212; color: #fff; }
+  textarea{ min-height: 100px; resize: vertical; }
+
+  @media (max-width: 1024px) {
+    .main-text{ font-size: 84px; }
+    .gallery-grid{ grid-template-columns: repeat(2, 1fr); }
+    .contact{ flex-direction: column; padding: 0 24px; }
+    .contact-image{ width: 100%; height: 300px; }
+  }
+  @media (max-width: 640px) {
+    .main-text{ font-size: 48px; }
+    .sub-text{ font-size: 16px; padding: 0 16px; }
+    #page3{ flex-wrap: wrap; gap: 16px; }
+    .service-card{ width: 100%; max-width: 420px; }
+    .gallery-grid{ grid-template-columns: 1fr; }
+    .project{ width: 100%; height: 240px; }
+    #about{ padding: 24px; }
+  }
+

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anvit Industries</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="header">
+        <div id="headitems">
+            <img id="logo" src="https://static.vecteezy.com/system/resources/previews/023/654/784/non_2x/golden-logo-template-free-png.png" alt="">
+            <a href="#page1" class="headitems">Home</a>
+            <a href="#page2" class="headitems">Information</a>
+            <a href="#page3" class="headitems">Services</a>
+            <a href="#page4" class="headitems">Project</a>
+            <a href="#page5" class="headitems">Contact</a>
+        </div>
+    </div>
+    
+    <div id="header2"></div>
+
+    <div id="main">
+
+
+        <div id="header2"></div>
+
+        <div id="page1">
+            <div class="bg-overlay"></div>
+            <div class="hero-content">
+                <div class="main-text">ANVIT INDUSTRIES</div>
+                <p class="sub-text">Electrical services, panel fabrication, and turnkey industrial solutions</p>
+                <a href="#page3" class="cta-button">Explore Services</a>
+            </div>
+        </div>
+                 
+
+        <div id="page2" class="page">
+
+            <div id="about">
+                <h1 id="aboutus">About Us</h1>
+                <p id="abtpara">We are <strong>ANVIT INDUSTRIES</strong> delivering reliable electrical contracting, custom control panels, and maintenance across industries.</p>
+                <ul class="about-list">
+                    <li>Certified technicians and on‑site support</li>
+                    <li>Custom PLC and MCC panel design</li>
+                    <li>Preventive maintenance and safety audits</li>
+                </ul>
+            </div>
+            <div id="p2image" class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1581091870622-9b6e1642e6ea?q=80&w=1200&auto=format&fit=crop" alt="Engineer inspecting industrial control panel">
+                <img src="https://images.unsplash.com/photo-1581091013837-2cedbf0a63fb?q=80&w=1200&auto=format&fit=crop" alt="Industrial wiring and cable trays">
+                <img src="https://images.unsplash.com/photo-1581093588401-7c79f74f7b06?q=80&w=1200&auto=format&fit=crop" alt="Electrician assembling switchgear">
+            </div>
+            
+            
+        </div>
+
+        <div id="page3" class="page">
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" alt="Electrical maintenance">
+                <h3>Electrical Maintenance</h3>
+                <p>End‑to‑end preventive and corrective maintenance for plants and facilities.</p>
+            </div>
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=1200&auto=format&fit=crop" alt="Control panel fabrication">
+                <h3>Panel Fabrication</h3>
+                <p>Custom PLC, MCC, and distribution panels built to standards.</p>
+            </div>
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1581093588401-7c79f74f7b06?q=80&w=1200&auto=format&fit=crop" alt="Industrial installation">
+                <h3>Industrial Installation</h3>
+                <p>Turnkey wiring, routing, and commissioning for new lines.</p>
+            </div>
+            <div class="service-card">
+                <img src="https://images.unsplash.com/photo-1509395176047-4d8d0bca6ce0?q=80&w=1200&auto=format&fit=crop" alt="Safety audits">
+                <h3>Safety Audits</h3>
+                <p>Electrical safety inspections and compliance documentation.</p>
+            </div>
+        </div>
+
+        <div id="page4" class="page">
+            <div class="project">
+                <img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?q=80&w=1200&auto=format&fit=crop" alt="Factory panel upgrade">
+                <div class="project-title">Factory Panel Upgrade</div>
+            </div>
+            <div class="project">
+                <img src="https://images.unsplash.com/photo-1542044801-9b3b456f95fe?q=80&w=1200&auto=format&fit=crop" alt="MCC panel installation">
+                <div class="project-title">MCC Installation</div>
+            </div>
+        </div>
+
+        <div id="page5" class="page">
+            <div class="contact">
+                <div class="contact-info">
+                    <h2>Contact Us</h2>
+                    <p>Email: info@anvitindustries.example</p>
+                    <p>Phone: +91 98765 43210</p>
+                    <a href="#" id="quoteBtn" class="cta-button">Request a Quote</a>
+                </div>
+                <img class="contact-image" src="https://images.unsplash.com/photo-1520607162513-77783f8b0d7d?q=80&w=1200&auto=format&fit=crop" alt="Industrial site overview">
+            </div>
+        </div>
+    </div>
+<script>
+(function(){
+  var fallback = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800"><rect width="100%" height="100%" fill="#222"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#bbb" font-family="Poppins, Arial, sans-serif" font-size="48">Image unavailable</text></svg>');
+  document.querySelectorAll('img').forEach(function(img){
+    img.loading = 'lazy';
+    img.referrerPolicy = 'no-referrer';
+    img.onerror = function(){ if(this.src !== fallback){ this.src = fallback; } };
+  });
+})();
+</script>
+<div id="quoteModal" class="modal" aria-hidden="true">
+  <div class="modal-dialog">
+    <button class="modal-close" aria-label="Close">×</button>
+    <h3>Request a Quote</h3>
+    <form id="quoteForm">
+      <div class="form-row"><input name="name" required placeholder="Your Name"></div>
+      <div class="form-row"><input type="email" name="email" required placeholder="Email"></div>
+      <div class="form-row"><input name="phone" required placeholder="Phone"></div>
+      <div class="form-row">
+        <select name="service">
+          <option value="Electrical Maintenance">Electrical Maintenance</option>
+          <option value="Panel Fabrication">Panel Fabrication</option>
+          <option value="Industrial Installation">Industrial Installation</option>
+          <option value="Safety Audit">Safety Audit</option>
+        </select>
+      </div>
+      <div class="form-row"><textarea name="message" required placeholder="Describe your requirement"></textarea></div>
+      <button type="submit" class="cta-button">Send</button>
+    </form>
+  </div>
+</div>
+<script>
+(function(){
+  var fallback = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800"><rect width="100%" height="100%" fill="#222"/><text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" fill="#bbb" font-family="Poppins, Arial, sans-serif" font-size="48">Image unavailable</text></svg>');
+  document.querySelectorAll('img').forEach(function(img){
+    img.loading = 'lazy';
+    img.referrerPolicy = 'no-referrer';
+    img.onerror = function(){ if(this.src !== fallback){ this.src = fallback; } };
+  });
+  var btn = document.getElementById('quoteBtn');
+  var modal = document.getElementById('quoteModal');
+  var closeBtn = modal.querySelector('.modal-close');
+  var form = document.getElementById('quoteForm');
+  function open(){ modal.classList.add('open'); modal.setAttribute('aria-hidden','false'); }
+  function close(){ modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); }
+  btn.addEventListener('click', function(e){ e.preventDefault(); open(); });
+  closeBtn.addEventListener('click', function(){ close(); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) close(); });
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var fd = new FormData(form);
+    var data = Object.fromEntries(fd.entries());
+    var subject = encodeURIComponent('Quote Request: ' + (data.service || 'General'));
+    var body = encodeURIComponent('Name: ' + data.name + '\nEmail: ' + data.email + '\nPhone: ' + data.phone + '\nService: ' + data.service + '\n\nMessage:\n' + data.message);
+    window.location.href = 'mailto:info@anvitindustries.example?subject=' + subject + '&body=' + body;
+    close();
+  });
+})();
+</script>
+</body>
+</html>
